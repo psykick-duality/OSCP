@@ -1,0 +1,542 @@
+{
+  "main": {
+    "id": "6c2617ae70ab53f5",
+    "type": "split",
+    "children": [
+      {
+        "id": "f7029d9e9545c344",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bbff4894b34efcc7",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/AD.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "AD.excalidraw"
+            }
+          },
+          {
+            "id": "5befa60ebdfadb56",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/AD.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "AD.excalidraw"
+            }
+          },
+          {
+            "id": "c9ab0dba0eaee387",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "OSCP/Mimikatz.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Mimikatz"
+            }
+          },
+          {
+            "id": "3729ebb51e4fc29e",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/SQL.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "SQL"
+            }
+          },
+          {
+            "id": "8cf3ecdbb1ef2d83",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/AD.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "AD.excalidraw"
+            }
+          },
+          {
+            "id": "18021aa1d8333e61",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "OSCP/SecretsDump.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "SecretsDump"
+            }
+          },
+          {
+            "id": "cfca9284b316483c",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Windows Priv ESC.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Windows Priv ESC.excalidraw"
+            }
+          },
+          {
+            "id": "f4d6ccee1236b1f7",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.12.7"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.12.7"
+            }
+          },
+          {
+            "id": "88b9a5600dba1268",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "OSCP/BloodHound.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "BloodHound"
+            }
+          },
+          {
+            "id": "c172138ad2eb4d43",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "OSCP/Lateral Movement.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Lateral Movement"
+            }
+          },
+          {
+            "id": "75ce96a7a6fc4606",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "OSCP/LDAP (389, 636, 3268, 3269).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "LDAP (389, 636, 3268, 3269)"
+            }
+          },
+          {
+            "id": "e260213a0e2bfe91",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "OSCP/AS-REP Roasting.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AS-REP Roasting"
+            }
+          },
+          {
+            "id": "7a09b1352d89d13c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "OSCP/Kerberoasting.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Kerberoasting"
+            }
+          },
+          {
+            "id": "3b6906ec1a3b78d6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "OSCP/RPC 135 139.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "RPC 135 139"
+            }
+          },
+          {
+            "id": "0c99fcf6b1989c8a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "OSCP/Zip File Cracking and VNC Password Crack.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Zip File Cracking and VNC Password Crack"
+            }
+          },
+          {
+            "id": "42c0b025d731a19e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "OSCP/445 SMB.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "445 SMB"
+            }
+          },
+          {
+            "id": "9fadb79f2cee2191",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "OSCP/Bruteforce.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Bruteforce"
+            }
+          },
+          {
+            "id": "7782962c6d56a259",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "OSCP/Scanning.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Scanning"
+            }
+          },
+          {
+            "id": "def27601d4bf84c6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "OSCP/System Commands.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "System Commands"
+            }
+          },
+          {
+            "id": "dfd615e1e8002e61",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BlackField - Windows.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "BlackField - Windows"
+            }
+          },
+          {
+            "id": "15da599c9c8a5e71",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Windows Priv ESC.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Windows Priv ESC.excalidraw"
+            }
+          },
+          {
+            "id": "c720cfa7e97fc653",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/AD.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "AD.excalidraw"
+            }
+          },
+          {
+            "id": "3256e25a490dd783",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/AD.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "AD.excalidraw"
+            }
+          },
+          {
+            "id": "501f5298e9293694",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/AD.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "AD.excalidraw"
+            }
+          },
+          {
+            "id": "66eead1141884218",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "OSCP/Lateral Movement.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Lateral Movement"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a4c50a3074c16f9e",
+    "type": "split",
+    "children": [
+      {
+        "id": "d9a448afef074c6c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8c85ab563423e918",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "0148f4449d5dfd89",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "net user",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabeticalReverse"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "cb1750e22b63456c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "5ec3a22eb23d8a99",
+    "type": "split",
+    "children": [
+      {
+        "id": "36efd8d0db1bd3cc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9509507b9bad1c73",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "OSCP/135 139 RPC.md",
+                "collapseAll": true,
+                "extraContext": true,
+                "sortOrder": "alphabetical",
+                "showSearch": true,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 135 139 RPC"
+            }
+          },
+          {
+            "id": "0f4f5a840411018b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "OSCP/135 139 RPC.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 135 139 RPC"
+            }
+          },
+          {
+            "id": "cadd7129c8b4bc5b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": true,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "ac76c0c76ea4cdb9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "OSCP/Bruteforce.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Bruteforce"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "5befa60ebdfadb56",
+  "lastOpenFiles": [
+    "OSCP/Mimikatz.md",
+    "Excalidraw/AD.excalidraw.md",
+    "Excalidraw/Linux.excalidraw.md",
+    "OSCP/Port-21 FTP.md",
+    "OSCP/Lateral Movement.md",
+    "OSCP/File Transfers Windows.md",
+    "Excalidraw/Windows Priv ESC.excalidraw.md",
+    "OSCP/Windows RevShells.md",
+    "OSCP/Port23 -Telnet.md",
+    "Excalidraw/Port 80 443.excalidraw.md",
+    "OSCP/Port 80 443.md",
+    "Excalidraw/SQL.md",
+    "Excalidraw/LINUX Priv.excalidraw.md",
+    "OSCP/SQL.md",
+    "OSCP/SSTI,SQL, CI.md",
+    "OSCP/STUCK?.md",
+    "OSCP/AD Open Ports.md",
+    "BlackField - Windows.md",
+    "OSCP/SecretsDump.md",
+    "OSCP/LSASS.md",
+    "OSCP/BloodHound.md",
+    "OSCP/RPC 135 139.md",
+    "OSCP/Kerberoasting.md",
+    "OSCP/LDAP (389, 636, 3268, 3269).md",
+    "OSCP/445 SMB.md",
+    "OSCP/AS-REP Roasting.md",
+    "Tech A/AddMessage.jpg",
+    "Tech A/AddMessage 1.jpg",
+    "Tech A",
+    "Tech A/AM1.jpg",
+    "Tech A/DD4.jpg",
+    "Tech A/AM44-fix.jpg",
+    "Tech A/AM4.jpg",
+    "Tech A/AM22-fix.jpg",
+    "Tech A/AM11-fix.jpg",
+    "Tech A/AddMessageBURP.jpg",
+    "Tech A/AddMessage2.jpg",
+    "Red Team",
+    "OSCP_Plus_Obsidian_Vault/Templates",
+    "OSCP_Plus_Obsidian_Vault/scripts/nmap_full.sh",
+    "OSCP_Plus_Obsidian_Vault/scripts/nmap_quick.sh",
+    "OSCP_Plus_Obsidian_Vault/scripts/new_target.sh",
+    "OSCP_Plus_Obsidian_Vault/scripts/new_ad_host.sh",
+    "OSCP_Plus_Obsidian_Vault/scripts",
+    "OSCP_Plus_Obsidian_Vault/00_Dashboard",
+    "OSCP_Plus_Obsidian_Vault/01_Targets/Standalone/_Templates",
+    "Untitled.canvas"
+  ]
+}

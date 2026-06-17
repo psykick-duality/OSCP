@@ -1,0 +1,11 @@
+
+- [ ] **You are right, Trust yourself, Learn from it and DO IT!**
+- [ ] **Go through, were you stuck same way?**
+- [ ] **Then, DO EVERYTHING**
+- [ ]  **Usernames for Passwords** **, BRUTEFORCE Default Wordlists, if usernames got, etc,** **SMB, WEB , Anything that has Authentication.**
+- [ ] **JUST GOOGLE IT !! (Rather than doing the same thing)**
+- [ ] **Learn it and do it!, its Okay.**
+- [ ] **Go through Methodology,Medium, Everything**
+- [ ] **DONT RUSH IN !!, Enumerate Slowly and then Complete and then move on**
+- [ ] **DEFAULT CREDS wordlist , grep -r ''**
+- [ ] **Each ADDED INFORMATION, Infinite possibilities open up , Each Cred You find opens up RPC, SMB, LDAP, Auth Login Etcc**
